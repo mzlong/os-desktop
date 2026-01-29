@@ -1,0 +1,7 @@
+{
+    "name":"大模型聚合平台",
+    "icon":"/home/zack/kde/assets/os.jpg",
+    "exec":"http://8.159.128.22:3002/",
+    "tags":["llmhub"],
+    "enlable": true
+}

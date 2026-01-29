@@ -1,0 +1,7 @@
+{
+    "name":"终端",
+    "icon":"/home/zack/kde/assets/os.jpg",
+    "exec":"/usr/bin/konsole",
+    "tags":["konsole"],
+    "enlable": true
+}

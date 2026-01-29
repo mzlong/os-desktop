@@ -1,0 +1,12 @@
+{
+  "policies": {
+    "DisableDeveloperTools": true,
+    "DisablePrivateBrowsing": true,
+    "DisableFormHistory": true,
+    "DisableAppUpdate": true,
+    "BlockAboutAddons": true,
+    "BlockAboutConfig": true,
+    "BlockAboutProfiles": true,
+    "DisableFirefoxAccounts": true
+  }
+}

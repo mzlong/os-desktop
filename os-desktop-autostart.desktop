@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=OS Desktop Autostart
+Exec=/usr/local/bin/os-desktop
+Type=Application
+NoDisplay=true

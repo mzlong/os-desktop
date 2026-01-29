@@ -1,0 +1,49 @@
+#!/bin/bash
+
+# =========================================
+# 1. 环境变量与 D-Bus (基础)
+# =========================================
+export QT_QPA_PLATFORM=xcb
+export GTK_IM_MODULE=fcitx5
+export QT_IM_MODULE=fcitx5
+export XMODIFIERS=@im=fcitx5
+export SDL_IM_MODULE=fcitx5
+
+# 修复 D-Bus (如果 SDDM 没带起来)
+if [ -z "$DBUS_SESSION_BUS_ADDRESS" ]; then
+    eval "$(dbus-launch --sh-syntax --exit-with-session)"
+fi
+
+<!-- sudo pacman -S picom -->
+
+# [修改这里] 启动窗口管理器和合成器
+# 尝试启动 picom (后台运行) --no-fading 禁用淡入淡出防止闪烁，-b 后台运行
+picom -b --no-fading & 
+
+
+# [修复2] 启动 Polkit 认证代理 (修复 PolicyKit1 错误)
+# 这是为了让普通用户有权限关机/重启/挂载U盘
+# 路径可能因发行版而异，以下是 Arch/KDE 的常见路径：
+if [ -f /usr/lib/polkit-kde-authentication-agent-1 ]; then
+    /usr/lib/polkit-kde-authentication-agent-1 &
+elif [ -f /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 ]; then
+    /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
+fi
+
+# [修复3] 电源管理 (可选，防止自动黑屏)
+xset s off      # 禁用屏幕保护
+xset -dpms      # 禁用电源节能
+xset s noblank  # 禁止黑屏
+
+# =========================================
+# 3. 启动输入法
+# =========================================
+fcitx5 -d -r &
+sleep 1
+
+
+# =========================================
+# 4. 启动主程序
+# =========================================
+# 使用 exec 确保进程替换，并在程序退出时注销
+exec /usr/local/bin/kde-custom-app

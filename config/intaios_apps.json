@@ -1,0 +1,99 @@
+{
+    "apps":[
+        {
+            "name":"小引Chat",
+            "icon":"/usr/share/intaios/llm/gpt.svg",
+            "exec":"/home/zack/insta_wuying_app/build/linux/x64/release/bundle/app",
+            "tags":["flutter","Application"],
+            "enlable": true
+        },
+
+        {
+            "name":"LLM API",
+            "icon":"/usr/share/intaios/llm/gemini.svg",
+            "exec":"/usr/share/intaios/pyqt_app.py",
+            "tags":["pyQT","Application"],
+            "enlable": true
+        },
+
+        {
+            "name":"环境感知",
+            "icon":"/usr/share/intaios/llm/doubao.svg",
+            "exec":"/home/zack/insta_wuying_app/build/linux/x64/release/bundle/app",
+            "tags":["flutter","Application"],
+            "enlable": true
+        },
+        {
+            "name":"豆包_chromium",
+            "icon":"/usr/share/intaios/llm/doubao.svg",
+            "exec":"chromium --kiosk https://www.doubao.com/chat/",
+            "tags":["web","firefox"],
+            "enlable": true
+        },
+        {
+            "name":"豆包",
+            "icon":"/usr/share/intaios/llm/doubao.svg",
+            "exec":"firefox --kiosk https://www.doubao.com/chat/",
+            "tags":["web","firefox"],
+            "enlable": true
+        },
+
+        {
+            "name":"算力服务",
+            "icon":"/usr/share/intaios/llm/azure.svg",
+            "exec":"/usr/bin/konsole",
+            "tags":["konsole"],
+            "enlable": true
+        },
+        {
+            "name":"终端",
+            "icon":"/home/zack/kde/assets/os.jpg",
+            "exec":"/usr/bin/konsole",
+            "tags":["konsole"],
+            "enlable": true
+        },
+        {
+            "name":"输入法设置",
+            "icon":"/home/zack/kde/assets/os.jpg",
+            "exec":"/usr/bin/fcitx5-configtool",
+            "tags":["fcitx5"],
+            "enlable": true
+        },
+        {
+            "name":"openbox",
+            "icon":"/home/zack/kde/assets/os.jpg",
+            "exec":"/usr/bin/openbox",
+            "tags":["openbox"],
+            "enlable": true
+        },
+
+        {
+            "name":"pyQT",
+            "icon":"/home/zack/kde/assets/os.jpg",
+            "exec":"/usr/bin/python /usr/share/intaios/pyqt_app2.py",
+            "tags":["pyQT","Application"],
+            "enlable": true
+        },
+        {
+            "name":"flutter",
+            "icon":"/home/zack/kde/assets/os.jpg",
+            "exec":"/home/zack/insta_wuying_app/build/linux/x64/release/bundle/app",
+            "tags":["flutter","Application"],
+            "enlable": true
+        },
+        {
+            "name":"pyQTbin",
+            "icon":"/home/zack/kde/assets/os.jpg",
+            "exec":"/usr/share/intaios/dist/pyqt_app",
+            "tags":["pyQT","Application"],
+            "enlable": false
+        },
+        {
+            "name":"QTAPP",
+            "icon":"/usr/share/intaios/llm/azure.svg",
+            "exec":"/usr/local/bin/kde-custom-app",
+            "tags":["QT","Application"],
+            "enlable": false
+        }
+    ]
+}

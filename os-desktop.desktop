@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=OS Desktop
+Comment=OS Desktop
+Exec=/usr/local/bin/os-desktop
+Icon=applications-system
+Terminal=false
+Type=Application
+Categories=System;

@@ -1,0 +1,7 @@
+{
+    "name":"小引Chat",
+    "icon":"/usr/share/intaios/llm/gpt.svg",
+    "exec":"/home/zack/insta_wuying_app/build/linux/x64/release/bundle/app",
+    "tags":["flutter","Application"],
+    "enlable": true
+}

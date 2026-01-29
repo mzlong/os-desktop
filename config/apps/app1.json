@@ -1,0 +1,7 @@
+{
+    "name":"豆包",
+    "icon":"/usr/share/intaios/llm/doubao.svg",
+    "exec":"firefox --kiosk https://www.doubao.com/chat/",
+    "tags":["web","firefox"],
+    "enlable": true
+}
